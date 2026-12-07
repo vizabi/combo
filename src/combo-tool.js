@@ -260,6 +260,7 @@ Combo.DEFAULT_UI = {
         "zoom",
         "technical",
         "presentation",
+        "dataexport",
         "about"
       ]
     },
